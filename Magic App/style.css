@@ -1,0 +1,38 @@
+
+body {
+    margin: 0;
+    background-color: #222222;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+nav {
+    background-color: #333333;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+main {
+    text-align: center;
+    margin-top: 120px;
+}
+
+h1 {
+    font-size: 48px;
+}
+
+button {
+    background-color: #174fdb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 25px;
+    cursor: pointer;
+}
